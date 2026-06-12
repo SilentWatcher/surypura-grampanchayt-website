@@ -1,0 +1,84 @@
+IMAGE PROMPTS — सूर्यपुरा ग्राम विकास पोर्टल
+============================================
+
+Use these prompts with Gemini / Midjourney / DALL-E to generate hyper-realistic images.
+
+---
+
+PROMPT 1 — Hero Leader Portrait
+--------------------------------
+Use: Hero.tsx avatar section
+Prompt:
+Hyper-realistic portrait of a dignified Indian village leader, male, age 45-50, wearing a crisp white kurta-pyjama with a saffron shawl, standing in a wheat field at golden hour, warm sunlight, confident and visionary expression, high detail, skin texture, 8K, photorealistic, DSLR, shallow depth of field
+
+---
+
+PROMPT 2 — Village Landscape (Aerial)
+---------------------------------------
+Use: Hero.tsx background / Open Graph
+Prompt:
+Aerial wide shot of a progressive Indian village at sunrise, green fields, solar panels on rooftops, paved roads, a modern school building, digital antenna, lush trees, vibrant colors, hyper-realistic, 8K, cinematic lighting, National Geographic style, bright and hopeful atmosphere
+
+---
+
+PROMPT 3 — Farmer Portrait (Story 1)
+---------------------------------------
+Use: Carousel.tsx — रामप्रसाद यादव
+Prompt:
+Hyper-realistic close-up portrait of a joyful Indian farmer, age 55, weathered hands holding fresh wheat crop, smiling face with wrinkles, wearing a khadi shirt and white pagdi/turban, golden sunlit background, detailed skin texture, authentic expression, 8K, Indian rural documentary photography style
+
+---
+
+PROMPT 4 — Woman Entrepreneur (Story 2)
+------------------------------------------
+Use: Carousel.tsx — सुनीता देवी
+Prompt:
+Hyper-realistic portrait of a confident Indian rural woman, age 30, wearing a vibrant green saree, standing in front of her small shop with a digital payment board, smiling proudly, morning light, detailed fabric texture, authentic Indian rural setting, 8K, photorealistic, candid documentary style
+
+---
+
+PROMPT 5 — Digital Panchayat Office
+--------------------------------------
+Use: Showcase.tsx — डिजिटल पंचायत card
+Prompt:
+Interior of a modern Indian village Panchayat office, a young female officer sitting at a desk with a computer, digital records on screen, Indian flag on wall, warm lighting, clean professional environment, hyper-realistic, 8K, wide angle, cinematic
+
+---
+
+PROMPT 6 — Village School Classroom
+--------------------------------------
+Use: Showcase.tsx — स्मार्ट स्कूल card
+Prompt:
+Hyper-realistic image of a bright Indian village school classroom, children sitting at desks with tablets, a teacher pointing at a smart board, large windows with sunlight streaming in, clean modern interior, rural India, 8K, photorealistic, warm and inspiring atmosphere
+
+---
+
+PROMPT 7 — Solar Energy Plant
+-------------------------------
+Use: Showcase.tsx — सोलर एनर्जी प्लांट card
+Prompt:
+Hyper-realistic wide shot of a solar panel farm in rural India, panels glistening in sunlight, green grass underneath, a village visible in the background with blue sky and white clouds, clean energy theme, vibrant colors, 8K, National Geographic style
+
+---
+
+PROMPT 8 — Community Health Center
+--------------------------------------
+Use: Showcase.tsx — स्वास्थ्य केंद्र card
+Prompt:
+Hyper-realistic image of a clean modern community health center in rural India, a female doctor in a white coat using a telemedicine tablet to consult with a patient, warm interior lighting, professional and caring atmosphere, 8K, documentary photography style
+
+---
+
+PROMPT 9 — Water Management System
+-------------------------------------
+Use: Showcase.tsx — जल प्रबंधन card
+Prompt:
+Hyper-realistic photo of a rural Indian village water purification and harvesting system, clean drinking water flowing from a tap, a woman filling a matka (clay pot), sunlight reflecting on water, lush green surroundings, vibrant colors, 8K
+
+---
+
+PROMPT 10 — Leadership Portrait (Quote Section)
+--------------------------------------------------
+Use: Leadership.tsx
+Prompt:
+Hyper-realistic portrait of an elderly wise Indian village head (sarpanch), age 60+, white kurta, gentle smile, warm eyes, seated in a traditional village setting with a bookshelf and awards behind him, soft natural window light, 8K, photorealistic, dignified and warm atmosphere

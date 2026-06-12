@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF8EE"/>
+      <stop offset="50%" stop-color="#FF7A00"/>
+      <stop offset="100%" stop-color="#1565C0"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.95)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.85)"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="100" cy="100" r="300" fill="rgba(255,255,255,0.05)"/>
+  <circle cx="1100" cy="530" r="400" fill="rgba(255,255,255,0.05)"/>
+  <circle cx="600" cy="315" r="250" fill="rgba(255,255,255,0.03)"/>
+  
+  <!-- Village skyline silhouette -->
+  <path d="M0 520 L40 480 L50 480 L50 450 L80 450 L80 480 L120 480 L120 460 L150 460 L150 480 L200 480 L200 430 L240 430 L240 480 L280 480 L280 470 L310 470 L310 480 L360 480 L360 440 L400 440 L400 480 L450 480 L450 455 L490 455 L490 480 L540 480 L540 435 L580 435 L580 480 L620 480 L620 465 L660 465 L660 480 L720 480 L720 445 L760 445 L760 480 L810 480 L810 460 L850 460 L850 480 L900 480 L900 438 L940 438 L940 480 L1000 480 L1000 450 L1050 450 L1050 480 L1100 480 L1100 465 L1140 465 L1140 480 L1200 480 L1200 630 L0 630 Z" fill="rgba(255,255,255,0.12)"/>
+  
+  <!-- Sun -->
+  <circle cx="850" cy="180" r="50" fill="#FFD54F" opacity="0.8"/>
+  <circle cx="850" cy="180" r="60" fill="#FFD54F" opacity="0.2"/>
+  
+  <!-- Main content card -->
+  <rect x="80" y="140" width="500" height="350" rx="24" fill="url(#card)" filter="drop-shadow(0 20px 60px rgba(0,0,0,0.15))"/>
+  
+  <!-- Icon logo -->
+  <circle cx="330" cy="200" r="32" fill="#FF7A00"/>
+  <text x="330" y="212" text-anchor="middle" fill="white" font-size="28" font-weight="bold" font-family="system-ui">SV</text>
+  
+  <!-- Hindi title -->
+  <text x="330" y="265" text-anchor="middle" fill="#1a1a1a" font-size="36" font-weight="800" font-family="system-ui">सूर्यपुरा ग्राम विकास</text>
+  <text x="330" y="305" text-anchor="middle" fill="#FF7A00" font-size="42" font-weight="800" font-family="system-ui">पोर्टल</text>
+  
+  <!-- Tagline -->
+  <text x="330" y="345" text-anchor="middle" fill="#666" font-size="16" font-family="system-ui">"डिजिटल भारत की ओर बढ़ता आत्मनिर्भर गांव"</text>
+  
+  <!-- Features -->
+  <g transform="translate(125, 380)">
+    <rect width="140" height="36" rx="18" fill="#0F9D58" opacity="0.1"/>
+    <text x="70" y="23" text-anchor="middle" fill="#0F9D58" font-size="13" font-weight="600" font-family="system-ui">🌾 स्मार्ट फार्मिंग</text>
+  </g>
+  <g transform="translate(280, 380)">
+    <rect width="140" height="36" rx="18" fill="#1565C0" opacity="0.1"/>
+    <text x="70" y="23" text-anchor="middle" fill="#1565C0" font-size="13" font-weight="600" font-family="system-ui">💻 डिजिटल पंचायत</text>
+  </g>
+  <g transform="translate(435, 380)">
+    <rect width="120" height="36" rx="18" fill="#FF7A00" opacity="0.1"/>
+    <text x="60" y="23" text-anchor="middle" fill="#FF7A00" font-size="13" font-weight="600" font-family="system-ui">🎓 स्मार्ट शिक्षा</text>
+  </g>
+  
+  <!-- Right side visual elements -->
+  <!-- Stats -->
+  <g transform="translate(680, 160)">
+    <rect width="160" height="100" rx="16" fill="rgba(255,255,255,0.9)" filter="drop-shadow(0 8px 24px rgba(0,0,0,0.08))"/>
+    <text x="80" y="35" text-anchor="middle" fill="#FF7A00" font-size="32" font-weight="800" font-family="system-ui">98%</text>
+    <text x="80" y="60" text-anchor="middle" fill="#333" font-size="14" font-weight="600" font-family="system-ui">साक्षरता दर</text>
+    <text x="80" y="80" text-anchor="middle" fill="#999" font-size="11" font-family="system-ui">Literacy Rate</text>
+  </g>
+  
+  <g transform="translate(880, 160)">
+    <rect width="160" height="100" rx="16" fill="rgba(255,255,255,0.9)" filter="drop-shadow(0 8px 24px rgba(0,0,0,0.08))"/>
+    <text x="80" y="35" text-anchor="middle" fill="#0F9D58" font-size="32" font-weight="800" font-family="system-ui">5000+</text>
+    <text x="80" y="60" text-anchor="middle" fill="#333" font-size="14" font-weight="600" font-family="system-ui">निवासी</text>
+    <text x="80" y="80" text-anchor="middle" fill="#999" font-size="11" font-family="system-ui">Residents</text>
+  </g>
+  
+  <g transform="translate(780, 290)">
+    <rect width="160" height="100" rx="16" fill="rgba(255,255,255,0.9)" filter="drop-shadow(0 8px 24px rgba(0,0,0,0.08))"/>
+    <text x="80" y="35" text-anchor="middle" fill="#1565C0" font-size="32" font-weight="800" font-family="system-ui">100%</text>
+    <text x="80" y="60" text-anchor="middle" fill="#333" font-size="14" font-weight="600" font-family="system-ui">डिजिटल रिकॉर्ड</text>
+    <text x="80" y="80" text-anchor="middle" fill="#999" font-size="11" font-family="system-ui">Digital Records</text>
+  </g>
+  
+  <!-- Tricolor bar at bottom -->
+  <rect x="0" y="590" width="1200" height="6" fill="#FF7A00"/>
+  <rect x="0" y="596" width="1200" height="6" fill="white"/>
+  <rect x="0" y="602" width="1200" height="6" fill="#0F9D58"/>
+  <rect x="0" y="608" width="1200" height="22" fill="#1565C0"/>
+  
+  <!-- Bottom text -->
+  <text x="600" y="622" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="12" font-family="system-ui">भारत का आदर्श डिजिटल गांव — मॉडल विलेज</text>
+</svg>

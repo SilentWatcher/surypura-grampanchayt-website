@@ -1,0 +1,6 @@
+आपको एक fictional rural development demo बनाना है।
+
+Demo Name: सूर्यपुरा ग्राम विकास पोर्टल
+Theme: गांव का विकास, शिक्षा, किसान, सड़क, पंचायत और डिजिटल पहचान
+Hero Character: एक visionary rural leader / development ambassador
+Style: Clean, premium, emotional, mobile-friendly
