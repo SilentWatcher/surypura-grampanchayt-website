@@ -140,7 +140,7 @@ export default function Footer({ onNavigate }: { onNavigate?: (id: string) => vo
               </a>
               <span className="text-gray-700">|</span>
               <span className="text-xs text-gray-600 flex items-center gap-1">
-                Made with <Heart size={10} className="text-red-500" /> for सूर्यपुरा
+                Made with <Heart size={10} className="text-red-500" /> for सूर्यपुरा.
               </span>
             </div>
           </div>
